@@ -14,6 +14,7 @@ Optionally:
 
 grunt --skipBuild
 
+---
 
 **`download-data`** to get the site data:
 
@@ -26,6 +27,7 @@ Optionally:
 
 `grunt download-data --toFile=secondary-build/build-data.json`
 
+---
 
 **`build-template`** to build an individual template:
 
@@ -37,6 +39,7 @@ Optionally:
 
 `grunt build-template --inFile=templates/departments/individual.html --data=.build/data.json --emitter`
 
+---
 
 **`build-templates`** to build all templates:
 
@@ -51,6 +54,7 @@ Optionally:
 
 `grunt build-templates --data=.build/data.json --concurrency=max --emitter`
 
+---
 
 **`build-page`** to build an individual page:
 
@@ -65,6 +69,7 @@ Optionally:
 
 `grunt build-page --inFile=index.html --outFile=secondary-build/homepage.html --data=.build/data.json --emitter`
 
+---
 
 **`build-pages`** to build all `pages/`
 
@@ -77,6 +82,7 @@ Optionally:
 
 * `concurrency` is still on the todo list. For now a single thread is used to build all pages.
 
+---
 
 **`build-order`** adds a `.build-order` directory for build order configuration if it does not exist.
 
